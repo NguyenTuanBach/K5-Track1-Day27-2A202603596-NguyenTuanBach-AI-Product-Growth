@@ -31,7 +31,7 @@ Mỗi ngưỡng TỰ TÍNH một mục `### <id>`. Suy ngược từ Khối 1 c�
 - Chi phí AI gộp mỗi người trả tiền = 28.000 + 14,75 × 2.500 = 64.885 ≈ 64.900đ.
 - Muốn hoàn vốn CAC ≤ 6 tháng: lãi gộp mỗi người trả tiền ≥ 420.000 ÷ 6 = 70.000đ.
 - Vậy chi phí AI gộp tối đa cho đèn xanh = 99.000 − 70.000 = 29.000đ.
-- Mốc đỏ là hoàn vốn quá 9 tháng: lãi gộp < 420.000 ÷ 9 = 46.667đ, tức chi phí AI gộp > 99.000 − 46.667 = 52.333 ≈ 52.000đ.
+- Mốc đỏ là hoàn vốn quá 9 tháng: lãi gộp < 420.000 ÷ 9 = 46.667đ, tức chi phí AI gộp > 99.000 − 46.667 = 52.333đ; làm tròn xuống thành mốc đỏ 52.000đ cho dễ nhớ.
 
 ### O3
 
