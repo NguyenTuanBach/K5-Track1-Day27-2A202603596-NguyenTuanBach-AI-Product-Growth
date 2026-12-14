@@ -112,8 +112,6 @@ Giờ tính từ lúc bắt đầu buổi. Giảng viên có thể xê dịch t�
 
 ## 2. Trả lời sếp (3 dòng)
 
-<!-- Viết ở Trạm 5, sau khi đã tô màu dashboard. Mỗi dòng một câu, có số. -->
-
-- Đèn bật trước: <!-- Điền: id và tên chỉ số, đang bao nhiêu, màu gì (XANH / VÀNG / ĐỎ / XÁM) -->
-- Luật chạy đầu tiên: <!-- Điền: "Luật N", vì số nào trong Khối 2 vượt ngưỡng nào -->
-- Tôi sẽ KHÔNG: <!-- Điền: việc bạn sẽ không làm dù đèn đỏ (vế KHÔNG THÌ của luật đó) -->
+- Đèn bật trước: L2 · Giữ chân tuần 4 · đang 20% ở đợt 3 · ĐỎ
+- Luật chạy đầu tiên: Luật 2, vì O2 = 64.900đ vượt ngưỡng đỏ 52.000đ suốt 4 tuần và mẫu 610 người trả tiền ≥ 300
+- Tôi sẽ KHÔNG: tăng hay giảm giá gói trả tiền để bù chi phí AI khi O2 đỏ (vế KHÔNG THÌ của Luật 2)

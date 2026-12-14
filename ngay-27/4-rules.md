@@ -2,48 +2,41 @@
 
 Cách làm: [docs/06](../docs/06-tram-4-luat.md). Khuôn: **NẾU** chỉ số vượt mức · **TRONG / TRÊN** bao lâu hoặc bao nhiêu khách · **VÀ** mẫu đủ lớn (khi số dễ nhiễu) · **THÌ** hành động bắt đầu bằng động từ · **KHÔNG THÌ** điều bị cấm.
 
-- Chọn 5 chỉ số quan trọng nhất, ưu tiên chỉ số báo sớm; mỗi chỉ số một luật. Ghi `id` ở tiêu đề luật.
-- Ngưỡng trong NẾU lấy từ `3-thresholds.md`.
-- Luật ngừng (vế THÌ bảo bạn dừng một việc đang làm): thêm `⏹` cuối tiêu đề. **Ít nhất 2 luật ⏹.**
-- Vế THÌ không dùng: xem xét, cân nhắc, đánh giá lại, theo dõi thêm.
-- Vế KHÔNG THÌ: phản xạ đầu tiên của bạn khi đèn này đỏ, viết thành điều cấm.
-- Dòng `VÀ` tuỳ chọn: không cần thì xoá dòng đó.
+## Luật 1 · L2 ⏹
+- NẾU: L2 < 22%
+- TRONG: 2 đợt đăng ký liên tiếp
+- VÀ: mỗi đợt có ít nhất 1.000 người đăng ký mới
+- THÌ: Dừng chiến dịch quảng cáo trả phí đang chạy sáng thứ Hai, dồn ngân sách đó vào sửa onboarding 7 ngày đầu
+- KHÔNG THÌ: Không đổ thêm ngân sách quảng cáo để bù số đăng ký
 
-## Luật 1 · <!-- TODO: id chỉ số, thêm ⏹ nếu là luật ngừng -->
-- NẾU: <!-- TODO: id, phép so sánh, ngưỡng bằng số -->
-- TRONG: <!-- TODO: bao lâu (2 tuần, 2 đợt liên tiếp …) hoặc trên bao nhiêu khách -->
-- VÀ: <!-- tuỳ chọn: mẫu đủ lớn, ví dụ "mỗi đợt ≥ … người" -->
-- THÌ: <!-- TODO: động từ + việc cụ thể làm được sáng thứ Hai tới -->
-- KHÔNG THÌ: <!-- TODO: điều bị cấm -->
+## Luật 2 · O2 ⏹
+- NẾU: O2 > 52.000đ
+- TRONG: 4 tuần liên tiếp
+- VÀ: có ít nhất 300 người trả tiền cuối tháng
+- THÌ: Cắt gói miễn phí từ 3 cuộc họp xuống 1 cuộc họp mỗi tháng và đặt trần 300 phút biên bản mỗi tháng cho tài khoản miễn phí
+- KHÔNG THÌ: Không giảm giá gói trả tiền xuống dưới 99.000đ để bù chi phí
 
-## Luật 2 · <!-- TODO -->
-- NẾU: <!-- TODO -->
-- TRONG: <!-- TODO -->
-- VÀ: <!-- tuỳ chọn -->
-- THÌ: <!-- TODO -->
-- KHÔNG THÌ: <!-- TODO -->
+## Luật 3 · L1
+- NẾU: L1 < 25%
+- TRONG: 2 tuần liên tiếp
+- VÀ: có ít nhất 1.000 đăng ký mới mỗi tuần
+- THÌ: Rút onboarding còn 1 bước "ghi thử một biên bản mẫu" và gọi 10 người chưa kích hoạt mỗi tuần để hỏi vướng ở đâu
+- KHÔNG THÌ: Không mua thêm lượt cài đặt từ quảng cáo
 
-## Luật 3 · <!-- TODO -->
-- NẾU: <!-- TODO -->
-- TRONG: <!-- TODO -->
-- VÀ: <!-- tuỳ chọn -->
-- THÌ: <!-- TODO -->
-- KHÔNG THÌ: <!-- TODO -->
+## Luật 4 · O3 ⏹
+- NẾU: O3 > 11,6%
+- TRONG: 2 tháng liên tiếp
+- VÀ: có ít nhất 300 người trả tiền
+- THÌ: Ngừng bán gói không giới hạn, tách gói theo số phút (60 phút giá 79.000đ, 300 phút giá 199.000đ)
+- KHÔNG THÌ: Không tăng giá gói 99.000đ để bù chi phí AI
 
-## Luật 4 · <!-- TODO -->
-- NẾU: <!-- TODO -->
-- TRONG: <!-- TODO -->
-- VÀ: <!-- tuỳ chọn -->
-- THÌ: <!-- TODO -->
-- KHÔNG THÌ: <!-- TODO -->
-
-## Luật 5 · <!-- TODO -->
-- NẾU: <!-- TODO -->
-- TRONG: <!-- TODO -->
-- VÀ: <!-- tuỳ chọn -->
-- THÌ: <!-- TODO -->
-- KHÔNG THÌ: <!-- TODO -->
+## Luật 5 · O1
+- NẾU: O1 < 3%
+- TRONG: 3 tuần liên tiếp
+- VÀ: có ít nhất 2.000 người dùng thử mới
+- THÌ: Đưa paywall lên ngay sau cuộc họp đầu tiên và chạy thử 2 tuần
+- KHÔNG THÌ: Không kéo dài gói miễn phí thêm để giữ chân
 
 ## Guardrail
 
-- <!-- TODO: chỉ số nào không được xấu đi khi bạn đẩy chỉ số nào, ở mức nào. Ví dụ dạng: "Khi đẩy [chỉ số chính] lên, [chỉ số khác] không được vượt [mức]; vượt thì thay đổi đó không tính là thắng." -->
+- Khi cắt gói miễn phí để hạ O2, tỷ lệ chuyển đổi dùng thử → trả tiền (O1) không được giảm dưới 4,5% trong 2 tháng liền; nếu giảm thì việc cắt gói không tính là thắng và phải trả lại hạn mức miễn phí cũ.
